@@ -1,0 +1,47 @@
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+**/auth.json
+
+# Dependencies
+**/node_modules/
+**/vendor/
+
+# Build outputs
+**/dist/
+**/dist-ssr/
+**/build/
+**/public/build/
+**/public/hot
+
+# Logs and runtime files
+*.log
+*.local
+.phpunit.result.cache
+.phpunit.cache/
+
+# Laravel generated files
+/backend/storage/*.key
+/backend/storage/logs/*
+/backend/storage/framework/cache/*
+/backend/storage/framework/sessions/*
+/backend/storage/framework/views/*
+/backend/bootstrap/cache/*.php
+
+# IDE and editor files
+.idea/
+.vscode/
+.fleet/
+.nova/
+.zed/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
