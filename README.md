@@ -167,13 +167,6 @@ npm run dev
 
 Open the local URL printed by Vite, commonly `http://localhost:5173`.
 
-## Environment and secrets
-
-- Keep backend credentials in the backend environment or a secret manager.
-- Never commit `.env` files containing real secrets.
-- Never expose private API credentials through `VITE_*` frontend variables.
-- Configure CORS, cookies, and Sanctum stateful domains for the actual frontend and backend hosts.
-- Configure Twilio credentials only in the backend environment if SMS delivery is enabled.
 
 ## Testing and release readiness
 
@@ -215,17 +208,7 @@ Potential next milestones, subject to the current implementation status:
 - Complete POS and offline billing workflows.
 - Add operational analytics and reporting.
 
-## Contributing
 
-1. Fork the repository.
-2. Create a focused feature branch.
-3. Include tests for behavior changes.
-4. Run the relevant backend and frontend checks.
-5. Submit a pull request describing the change.
-
-## License
-
-Add a license file before accepting external contributions or distributing the project. Without an explicit license, the repository's code is not automatically open for reuse.
 
 ---
 
